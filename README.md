@@ -1,3 +1,5 @@
+> Imported copy of [microsoft/ai-dev-gallery](https://github.com/microsoft/ai-dev-gallery) by microsoft, kept for reference.
+
 ![WindowsAI hero image](docs/images/header.png)
 
 <h1 align="center">
