@@ -1,5 +1,9 @@
 > Imported copy of [microsoft/ai-dev-gallery](https://github.com/microsoft/ai-dev-gallery) by microsoft, kept for reference.
 
+> Fork maintained by Conor Gomes / 208 Fence and Gate LLC.
+
+License: MIT, see LICENSE.
+
 ![WindowsAI hero image](docs/images/header.png)
 
 <h1 align="center">
